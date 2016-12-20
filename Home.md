@@ -1,2 +1,2 @@
-Welcome to the Intelecare wiki!
+Welcome to the Intelehealth wiki!
 
