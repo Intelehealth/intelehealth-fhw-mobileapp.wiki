@@ -15,4 +15,6 @@ Once you have exported the your new engine, make sure you can locate it.
 2. On your computer, navigate to the location of the Android Client repository.
 3. Open the repo, and navigate to the assets folder (or where the folder should be). This is as follows: android > app > src > main > assets (if it exists, otherwise, create assets).
 4. Rename your JSON file to the appropriate name: knowledge, famHist, patHist, physExam. _Should end with .json, regardless of name_
-5. Drag your renamed JSON file into the assets folder, and replace existing files if necessary. You could also store the existing file there, by just renaming it as OLD_ _originalfilename_ .json.
+5. Drag your renamed JSON file into the assets folder, and replace existing files if necessary. You could also store the existing file there, by just renaming it as OLD-_originalfilename_.json.
+
+If there are any job aids that need to be added, create a new folder in the assets folder called _physicalExam_assets_. Then add all job aids into that folder.
