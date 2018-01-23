@@ -1,5 +1,5 @@
-## Export the Knowledge Engine
-In Freemind, you need to export your knowledge engine mind map as a JSON file. To do this, you must use a script that allows for the export of mind maps into different formats. 
+## Export the Mind Map
+In Freemind, you need to export your mind map as a JSON file. To do this, you must use a script that allows for the export of mind maps into different formats. 
 
 1. Open Freemind
 2. Make sure you are on the right map you wish to export
@@ -8,8 +8,8 @@ In Freemind, you need to export your knowledge engine mind map as a JSON file. T
 5. Choose the location and filename for the exported JSON file. _Make sure that the destination filename ends with .json._
 6. Click export, and you are done.
 
-## Load New Knowledge Engine
-Once you have exported the your new engine, make sure you can locate it. 
+## Load New JSON file
+Once you have exported your mins maps, make sure you can locate it. 
 
 1. Locate your new JSON file.
 2. On your computer, navigate to the location of the Android Client repository.
