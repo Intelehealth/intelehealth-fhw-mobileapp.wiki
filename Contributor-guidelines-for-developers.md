@@ -1,6 +1,7 @@
 ## Creating an issue:
 
 ## Developer calls for milestone and sprint planning:
+Issues are added to a milestone.
 
 ## How issues are chosen for a milestone or a sprint:
 
@@ -21,6 +22,14 @@ Good commit descriptions:
 Bad commit descriptions:
 * Minor fixes
 * John's commits
+
+Working on an issue goes through the following:
+### Backlog
+### Requirements gathering
+### In progress
+### Review/QnA
+### Testing
+### Completed
 
 ## Creating a pull request for your branch and merging it into the master:
 
