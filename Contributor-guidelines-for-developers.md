@@ -23,3 +23,5 @@ Bad commit descriptions:
 * John's commits
 
 ## Creating a pull request for your branch and merging it into the master:
+
+## Closing the issue:
