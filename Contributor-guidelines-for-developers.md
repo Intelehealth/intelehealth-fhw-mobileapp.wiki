@@ -9,6 +9,7 @@ Once you choose an open issue to work, add yourself as an assignee. Create a bra
 Good branch names:
 * #200-language-support-for-odiya
 * #108-#109-#112-added-activity-for-patient-registration
+
 Bad branch names:
 * julies-branch
 
