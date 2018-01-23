@@ -17,6 +17,7 @@ Commit frequently to your branch! Name your commits something meaningful!
 Good commit descriptions:
 * Fix for issue #425
 * Created sync activity
+
 Bad commit descriptions:
 * Minor fixes
 * John's commits
