@@ -1,6 +1,8 @@
 ## Export the Mind Map
 In Freemind, you need to export your mind map as a JSON file. To do this, you must use a script that allows for the export of mind maps into different formats. 
 
+Here is the script that we use: https://gist.github.com/amalafrozalam/2f4903613b23035e02caf9cdd5690831
+
 1. Open Freemind
 2. Make sure you are on the right map you wish to export
 3. File > Export > Using XSLT....
