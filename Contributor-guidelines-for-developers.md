@@ -1,8 +1,8 @@
 ## Creating an issue:
 
 ## Developer calls for milestone and sprint planning:
-Tech team calls occur weekly on Monday at 10:00 pm EST. We use Skype for group calls. Make sure you have the latest version of Skype installed. Use the link below to join the call.
-"Join":https://join.skype.com/C6hKycJn0IOn
+Tech team calls occur weekly on Monday at 10:00 pm EST. We use Skype for group calls. Make sure you have the latest version of Skype installed. Use the link below to join the call. 
+https://join.skype.com/C6hKycJn0IOn/
 
 ## How issues are chosen for a milestone or a sprint:
 
